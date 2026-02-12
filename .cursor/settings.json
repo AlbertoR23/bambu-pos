@@ -1,0 +1,13 @@
+{
+    "css.lint.unknownAtRules": "ignore",
+    "files.associations": {
+      "*.css": "tailwindcss",
+      "*.scss": "tailwindcss",
+      "*.postcss": "tailwindcss"
+    },
+    "editor.quickSuggestions": {
+      "strings": true,
+      "comments": true,
+      "other": true
+    }
+  }
